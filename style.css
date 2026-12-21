@@ -228,3 +228,9 @@ footer {
   }
 
 }
+
+.copy-button {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 12px;
+}

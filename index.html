@@ -3,29 +3,21 @@
 
 <head>
   <meta charset="UTF-8">
-
   <meta
     name="viewport"
     content="width=device-width, initial-scale=1.0"
   >
-
   <meta
     name="description"
-    content="Simple EVM blockchain address validator and checksum checker."
+    content="Simple EVM blockchain address format validator."
   >
-
   <title>EVM Address Checker</title>
-
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
   <main class="container">
-
-    <div class="badge">
-      EVM TOOL
-    </div>
+    <div class="badge">EVM TOOL</div>
 
     <h1>EVM Address Checker</h1>
 
@@ -34,65 +26,55 @@
     </p>
 
     <section class="card">
-
-      <label for="address">
-        Wallet Address
-      </label>
+      <label for="address">Wallet Address</label>
 
       <div class="input-row">
-
         <input
           id="address"
           type="text"
           placeholder="0x..."
           autocomplete="off"
         >
-
-        <button onclick="checkAddress()">
-          Check
-        </button>
-
+        <button onclick="checkAddress()">Check</button>
       </div>
 
-      <div
-        id="result"
-        class="result hidden"
-      ></div>
+      <div id="result" class="result hidden" aria-live="polite"></div>
 
+      <button
+        id="copyAddress"
+        class="copy-button hidden"
+        type="button"
+        onclick="copyAddress()"
+      >
+        Copy address
+      </button>
     </section>
 
     <section class="info">
-
       <div>
         <strong>✓</strong>
         <span>Ethereum compatible</span>
       </div>
-
       <div>
         <strong>✓</strong>
-        <span>Checksum detection</span>
+        <span>Copy validated address</span>
       </div>
-
       <div>
         <strong>✓</strong>
         <span>No wallet connection</span>
       </div>
-
       <div>
         <strong>✓</strong>
         <span>No data stored</span>
       </div>
-
     </section>
 
     <footer>
       Runs entirely in your browser
     </footer>
-
   </main>
 
   <script src="script.js"></script>
-
 </body>
 
 </html>
